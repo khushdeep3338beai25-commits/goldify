@@ -40,28 +40,6 @@ The platform showcases a conceptual financial intelligence product focused on go
 - Responsive Web Design
 - CSS Market Visualizations
 
-## 🚀 Run Locally
-
-Navigate to the repository root:
-
-```bash
-cd ~/Desktop/Projects/thecore-100-days-web
-```
-
-Start the local server:
-
-```bash
-python3 -m http.server 8080
-```
-
-Open the website in your browser:
-
-```text
-http://localhost:8080/phase-3-complete-websites/site/day-060-goldify/
-```
-
-No installation or build process is required.
-
 ## 📂 Project Structure
 
 ```text
