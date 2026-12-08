@@ -78,12 +78,6 @@ day-060-goldify/
 └── assets/
 ```
 
-## 👩‍💻 Project
-
-**Day 060 of TheCore 100 Days of Web Development Challenge**
-
-Built with creativity, precision, and a passion for modern web design.
-
 ---
 
 ⭐ If you like this project, consider giving the repository a star!
