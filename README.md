@@ -78,26 +78,6 @@ day-060-goldify/
 └── assets/
 ```
 
-## 🎨 Design Philosophy
-
-Goldify embraces a premium digital aesthetic through:
-
-- Sophisticated gold-inspired visual elements
-- Cinematic layouts
-- Modern typography
-- Clean and elegant interfaces
-- Interactive data-inspired visualizations
-- Smooth transitions and animations
-- Responsive layouts across devices
-
-## ⚠️ Disclaimer
-
-Goldify is a frontend demonstration project.
-
-All market figures, pricing plans, integrations, and financial insights are illustrative sample content.
-
-This website does not provide financial advice, connect to live market data, or execute trades. Contact and newsletter forms validate in the browser but do not transmit data until a backend service is configured.
-
 ## 👩‍💻 Project
 
 **Day 060 of TheCore 100 Days of Web Development Challenge**
