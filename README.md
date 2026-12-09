@@ -56,22 +56,7 @@ python3 -m http.server 8080
 http://localhost:8080
 ```
 
-## 📂 Project Structure
 
-```text
-goldify/
-│
-├── index.html
-├── about.html
-├── features.html
-├── pricing.html
-├── insights.html
-├── contact.html
-│
-├── css/
-├── js/
-└── assets/
-```
 
 ## ⚡ Highlights
 
