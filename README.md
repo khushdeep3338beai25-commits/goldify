@@ -10,19 +10,6 @@ Built with a focus on modern design, usability, and responsive interactions, the
 
 ---
 
-## ✨ Features
-
-- **Cinematic Homepage** — A visually immersive introduction to the Goldify experience.
-- **Premium Visual Identity** — Elegant gold-inspired aesthetics and sophisticated typography.
-- **Interactive Dashboards** — Engaging financial data-inspired visualizations.
-- **Market Analysis** — Illustrative gold market insights and analytical perspectives.
-- **Feature Exploration** — Dedicated sections showcasing platform capabilities.
-- **Pricing Experience** — Beautifully structured subscription plans and comparisons.
-- **Editorial Insights** — Financial perspectives and curated market-related content.
-- **Contact & Enquiries** — Dedicated contact experience with browser-based form validation.
-- **Responsive Design** — Optimized layouts for desktop, tablet, and mobile devices.
-- **Smooth Interactions** — Subtle animations, transitions, and modern navigation.
-
 ## 📄 Explore the Platform
 
 | Page | Experience |
