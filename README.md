@@ -19,19 +19,6 @@ Built with a focus on modern design, usability, and responsive interactions, the
 | `features.html` | Discover analytical capabilities |
 | `pricing.html` | Explore plans and comparisons |
 | `insights.html` | Read market perspectives |
-| `contact.html` | Get in touch with Goldify |
-
-## 🎨 Design Philosophy
-
-Goldify brings together financial sophistication and contemporary digital design.
-
-- Rich gold-inspired visual accents
-- Cinematic compositions and elegant layouts
-- Refined typography and visual hierarchy
-- Clean, intuitive navigation
-- Interactive market-inspired visualizations
-- Subtle motion and smooth transitions
-- Consistent responsive design
 
 ## 🛠️ Built With
 
